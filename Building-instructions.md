@@ -12,10 +12,6 @@
 - Emscripten:
   - [1.32](https://kripken.github.io/emscripten-site/docs/building_from_source/building_emscripten_from_source_on_mac_os_x.html) (other versions may work)
 
-**Starting point**
-- Pick a branch:
-  - [1.7](../tree/1.7)
-
 1) Download and unpack Google Test:  
 `./setup.sh`
 
