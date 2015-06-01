@@ -1,6 +1,6 @@
 **Topics**
-- [Building instructions](../Building-instructions)
-- [Testing instructions](../Testing-instructions)
+- [Building instructions](Building-instructions)
+- [Testing instructions](Testing-instructions)
 
 **Reference**
 - [Google Test](https://code.google.com/p/googletest)
