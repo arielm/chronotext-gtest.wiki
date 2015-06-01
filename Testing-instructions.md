@@ -27,3 +27,8 @@ Running main() from gtest_main.cc
 [==========] 1 test from 1 test case ran. (10 ms total)
 [  PASSED  ] 1 test.
 ```
+
+**Notes**
+- Roadmap:
+  - Testing for iOS. Pre-requisite: device deployment capabilities (TODO: implement via [phonegap / ios-deploy](https://github.com/phonegap/ios-deploy).)
+  - Using CMAKE for building and for deploying to devices.
