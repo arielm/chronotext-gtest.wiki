@@ -20,3 +20,7 @@
 - `./build-ios.sh`  
 - `./build-android.sh`  
 - `./build-emscripten.sh`  
+
+**Notes:**
+- Edit any of the `build-*.sh` files in order to build the tests:
+  - Just a matter of using `-Dgtest_build_tests=ON`
