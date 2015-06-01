@@ -11,7 +11,7 @@
 
 **Starting point**
 - Pick a branch:
-  - [1.7](https://github.com/arielm/chronotext-boost/tree/1.7)
+  - [1.7](../tree/1.7)
 
 1) Download and unpack Google Test:  
 `./setup.sh`
