@@ -1,5 +1,6 @@
 **Topics**
-- [Building instructions](https://github.com/arielm/chronotext-gtest/wiki/Building-instructions)
+- [Building instructions](../Building-instructions)
+- [Testing instructions](../Testing-instructions)
 
 **Reference**
 - [Google Test](https://code.google.com/p/googletest)
