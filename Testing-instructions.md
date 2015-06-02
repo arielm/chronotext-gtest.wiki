@@ -2,14 +2,16 @@
 - [Building instructions](Building instructions)
 
 **Pre-requisites:**
+- iOS: device connected and accessible via [ios-deploy](https://github.com/phonegap/ios-deploy)
 - Android: device connected and accessible via `adb`
 - Define the `GTEST_PATH` variable, e.g.  
 `export GTEST_PATH=~/Documents/chronotext-gtest`
 
-1) `cd $GTEST_PATH/test`
+1) `cd "$GTEST_PATH/test"`
 
 2) Run [hello_gtest.cpp](../blob/master/test/hello_gtest.cpp) for the platform of your choice:
 - `./run-macosx.sh`
+- `./build-ios.sh`
 - `./run-android.sh`
 - `./run-emscripten.sh`
 
@@ -29,8 +31,5 @@ Running main() from gtest_main.cc
 ```
 
 **Notes**
-- Roadmap (*old*):
-  - Testing for iOS. Pre-requisite: device deployment capabilities (TODO: implement via [phonegap / ios-deploy](https://github.com/phonegap/ios-deploy).)
-  - Using CMAKE for building and for deploying to devices.
-- Roadmap (*updated*):
+- Roadmap:
   - Rely on solutions like [Polly](https://github.com/ruslo/polly) and [Hunter](https://github.com/ruslo/hunter)...
