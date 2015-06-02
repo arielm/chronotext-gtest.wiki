@@ -11,6 +11,8 @@
     `export NDK_PATH=~/android-ndk`
 - Emscripten:
   - [1.32](https://kripken.github.io/emscripten-site/docs/building_from_source/building_emscripten_from_source_on_mac_os_x.html) (other versions may work)
+  - Define the `EMSCRIPTEN_PATH` variable, e.g.  
+    `export EMSCRIPTEN_PATH=~/emscripten`  
 
 1) Download and unpack Google Test:  
 `./setup.sh`
@@ -27,3 +29,5 @@
   - `gtest_main`
 - Edit any of the `build-*.sh` files in order to build the tests:
   - `cmake` should be invoked with `-Dgtest_build_tests=ON`
+- When building for Emscripten, be sure to properly include `cxxabi.h`, e.g.
+  - `ln -s ${EMSCRIPTEN_PATH}/system/lib/libcxxabi/include/cxxabi.h ${EMSCRIPTEN_PATH}/system/local/include/`
