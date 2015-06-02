@@ -22,5 +22,8 @@
 - `./build-emscripten.sh`  
 
 **Notes:**
+- The following static libs are built by default (in the `lib` folder):
+  - `gtest`
+  - `gtest_main`
 - Edit any of the `build-*.sh` files in order to build the tests:
-  - Just a matter of using `-Dgtest_build_tests=ON`
+  - `cmake` should be invoked with `-Dgtest_build_tests=ON`
