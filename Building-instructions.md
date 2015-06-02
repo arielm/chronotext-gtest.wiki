@@ -30,4 +30,4 @@
 - Edit any of the `build-*.sh` files in order to build the tests:
   - `cmake` should be invoked with `-Dgtest_build_tests=ON`
 - When building for Emscripten, be sure to properly include `cxxabi.h`, e.g.
-  - `ln -s ${EMSCRIPTEN_PATH}/system/lib/libcxxabi/include/cxxabi.h ${EMSCRIPTEN_PATH}/system/local/include/`
+  - `ln -s "$EMSCRIPTEN_PATH/system/lib/libcxxabi/include/cxxabi.h" "$EMSCRIPTEN_PATH/system/local/include/"`
