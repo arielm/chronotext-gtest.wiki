@@ -2,10 +2,11 @@
 - [Building instructions](Building instructions)
 
 **Pre-requisites:**
-- iOS: device connected and accessible via [ios-deploy](https://github.com/phonegap/ios-deploy)
-- Android: device connected and accessible via `adb`
+- iOS: device connected and accessible via [`ios-deploy`](https://github.com/phonegap/ios-deploy).
+- Android: device connected and accessible via [`adb`](http://developer.android.com/tools/help/adb.html).
+- Emscripten: [`node`](https://nodejs.org) accessible from the command-line.
 - Define the `GTEST_PATH` variable, e.g.  
-`export GTEST_PATH=~/Documents/chronotext-gtest`
+`export GTEST_PATH=~/DEV/chronotext-gtest`
 
 1) `cd "$GTEST_PATH/test"`
 
