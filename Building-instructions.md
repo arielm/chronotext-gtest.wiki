@@ -12,16 +12,16 @@
   - [1.32](https://kripken.github.io/emscripten-site/docs/building_from_source/building_emscripten_from_source_on_mac_os_x.html)  
 
 ***Starting point***
-- Android: define the `NDK_PATH` variable, e.g.  
-    `export NDK_PATH=~/DEV/android-ndk`
-- Emscripten: define the `EMSCRIPTEN_PATH` variable, e.g.  
-    `export EMSCRIPTEN_PATH=~/DEV/emscripten`  
+- Android: define the `NDK_ROOT` variable, e.g.  
+    `export NDK_ROOT=~/DEV/android-ndk`
+- Emscripten: define the `EMSCRIPTEN_ROOT` variable, e.g.  
+    `export EMSCRIPTEN_ROOT=~/DEV/emscripten`  
 
 1) Download and unpack Google Test:  
 `./setup.sh`
 
 2) Build for the target of your choice:  
-- `./build-macosx.sh`  
+- `./build-osx.sh`  
 - `./build-ios.sh`  
 - `./build-android.sh`  
 - `./build-emscripten.sh`  
@@ -33,4 +33,4 @@
 - Edit any of the `build-*.sh` files in order to build the tests:
   - `cmake` should be invoked with `-Dgtest_build_tests=ON`
 - Emscripten: be sure to properly include `cxxabi.h`, e.g.
-  - `ln -s "$EMSCRIPTEN_PATH/system/lib/libcxxabi/include/cxxabi.h" "$EMSCRIPTEN_PATH/system/local/include/"`
+  - `ln -s "$EMSCRIPTEN_ROOT/system/lib/libcxxabi/include/cxxabi.h" "$EMSCRIPTEN_ROOT/system/local/include/"`
