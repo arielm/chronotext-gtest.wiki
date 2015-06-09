@@ -5,13 +5,13 @@
 
 **Starting point:**
 - [Building instructions](Building instructions)
-- Define the `GTEST_PATH` variable, e.g.  
-`export GTEST_PATH=~/DEV/chronotext-gtest`
+- Define the `GTEST_ROOT` variable, e.g.  
+`export GTEST_ROOT=~/DEV/chronotext-gtest`
 
-1) `cd "$GTEST_PATH/test"`
+1) `cd "$GTEST_ROOT/test"`
 
-2) Build and run [hello_gtest.cpp](../blob/master/test/hello_gtest.cpp) on the target of your choice:
-- `./run-macosx.sh`
+2) Build and run [HelloGTest.cpp](../blob/master/test/HelloGTest.cpp) on the target of your choice:
+- `./run-osx.sh`
 - `./run-ios.sh`
 - `./run-android.sh`
 - `./run-emscripten.sh`
@@ -32,6 +32,4 @@ Running main() from gtest_main.cc
 ```
 
 **Roadmap**
-- Using cmake for building (and maybe running) tests
-  - Wisdom that should be put to use: [Polly](https://github.com/ruslo/polly) and [Hunter](https://github.com/ruslo/hunter)...
 - Building and running Google's [official test-suite](https://github.com/arielm/googletest/tree/patches/test) on all the supported targets.
