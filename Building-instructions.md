@@ -17,14 +17,19 @@
 - Emscripten: define the `EMSCRIPTEN_ROOT` variable, e.g.  
     `export EMSCRIPTEN_ROOT=~/DEV/emscripten`  
 
-1) Download and unpack Google Test:  
-`./setup.sh`
+1) Download and unpack GoogleTest:
+```
+cd chronotext-gtest
+./setup.sh
+```
 
-2) Build for the target of your choice:  
-- `./build-osx.sh`  
-- `./build-ios.sh`  
-- `./build-android.sh`  
-- `./build-emscripten.sh`  
+2) Build for the target of your choice:
+```
+./build-osx.sh
+./build-ios.sh
+./build-android.sh
+./build-emscripten.sh
+```
 
 **Notes:**
 - The following static libs are built by default (in the `lib` folder):
