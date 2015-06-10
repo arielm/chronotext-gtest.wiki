@@ -8,10 +8,10 @@
 - Define the `GTEST_ROOT` variable, e.g.  
 `export GTEST_ROOT=~/DEV/chronotext-gtest`
 
-1) `cd test`
-
-2) Build and run [HelloGTest.cpp](../blob/master/test/HelloGTest.cpp) on the target of your choice:
+Build and run [HelloGTest.cpp](../blob/master/test/HelloGTest.cpp) on the target of your choice:
 ```
+cd test
+
 ./run-osx.sh
 ./run-ios.sh
 ./run-android.sh
