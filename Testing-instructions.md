@@ -8,7 +8,7 @@
 - Define the `GTEST_ROOT` variable, e.g.  
 `export GTEST_ROOT=~/DEV/chronotext-gtest`
 
-Build and run [HelloGTest.cpp](../blob/master/test/HelloGTest.cpp) on the target of your choice:
+Build and run [HelloGTest.cpp](../blob/master/test/HelloGTest.cpp) on the relevant platforms:
 ```
 cd test
 
@@ -34,4 +34,4 @@ Running main() from gtest_main.cc
 ```
 
 **Roadmap**
-- Building and running Google's [official test-suite](https://github.com/arielm/googletest/tree/patches/test) on all the supported targets.
+- Building and running Google's [official test-suite](https://github.com/arielm/googletest/tree/patches/test) on all the relevant platforms.
