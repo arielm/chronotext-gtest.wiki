@@ -2,13 +2,13 @@
 - Development environment:
   - OSX 10.10.3
   - [CMake 3.2.2](http://www.cmake.org)
-- OSX and iOS targets:
+- OSX and iOS platforms:
   - XCode 6.3.1 (clang 3.6)
   - [Command-line tools](https://developer.apple.com/downloads)
-- Android target:
+- Android platform:
   - [NDK r10e](https://developer.android.com/tools/sdk/ndk) (GCC 4.9)
   - [SDK Tools r24.2.0](http://developer.android.com/tools/sdk/tools-notes.html), with SDK Platform 16
-- Emscripten target:
+- Emscripten platform:
   - [1.32](https://kripken.github.io/emscripten-site/docs/building_from_source/building_emscripten_from_source_on_mac_os_x.html)  
 
 ***Starting point***
@@ -23,7 +23,7 @@ cd chronotext-gtest
 ./setup.sh
 ```
 
-2) Build for the target of your choice:
+2) Build for the relevant platforms:
 ```
 ./build-osx.sh
 ./build-ios.sh
