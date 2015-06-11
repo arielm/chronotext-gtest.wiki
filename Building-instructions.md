@@ -11,7 +11,7 @@
 - Emscripten platform:
   - [1.32](https://kripken.github.io/emscripten-site/docs/building_from_source/building_emscripten_from_source_on_mac_os_x.html)  
 
-***Starting point***
+**Starting point**
 - Android: define the `NDK_ROOT` variable, e.g.  
     `export NDK_ROOT=~/DEV/android-ndk`
 - Emscripten: define the `EMSCRIPTEN_ROOT` variable, e.g.  
