@@ -37,5 +37,7 @@ cd chronotext-gtest
   - `gtest_main`
 - Edit any of the `build-*.sh` files in order to build the tests:
   - `cmake` should be invoked with `-Dgtest_build_tests=ON`
+- [Ninja 1.5.3](https://martine.github.io/ninja) is currently used, but not mandatory. In order to disable it:
+  - `cmake` should be invoked without `-G Ninja`
 - Emscripten: be sure to properly include `cxxabi.h`, e.g.
   - `ln -s "$EMSCRIPTEN_ROOT/system/lib/libcxxabi/include/cxxabi.h" "$EMSCRIPTEN_ROOT/system/local/include/"`
