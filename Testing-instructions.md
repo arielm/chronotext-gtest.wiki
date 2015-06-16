@@ -5,6 +5,7 @@
 
 **Starting point:**
 - [Building instructions](Building instructions)
+- Emscripten: apply this [tiny patch](https://github.com/arielm/chronotext-gtest/blob/master/patches/emscripten-1.32.0/patch.diff) to [1.32.0](https://github.com/kripken/emscripten/tree/1.32.0)
 - Define the `GTEST_ROOT` variable, e.g.  
 `export GTEST_ROOT=~/DEV/chronotext-gtest`
 
