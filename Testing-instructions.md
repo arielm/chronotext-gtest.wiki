@@ -65,3 +65,6 @@ Running main() from gtest_main.cc
 [==========] 17 tests from 1 test case ran. (22 ms total)
 [  PASSED  ] 17 tests.
 ```
+
+**Notes:**
+- `$RUN_TEST` is a shortcut to `"ctest -S $GTEST_ROOT/cmake/run.cmake -VV"` 
