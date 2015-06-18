@@ -20,7 +20,7 @@
 1) Download and unpack GoogleTest:
 ```
 cd chronotext-gtest
-./setup.sh
+source setup.sh
 ```
 
 2) Build for the relevant platforms:
