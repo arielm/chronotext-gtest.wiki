@@ -9,30 +9,59 @@
 - Define the `GTEST_ROOT` variable, e.g.  
 `export GTEST_ROOT=~/DEV/chronotext-gtest`
 
-Build and run [HelloGTest.cpp](../blob/master/test/HelloGTest.cpp) on the relevant platforms:
+Build and run [gtest-message_test.cc](../blob/master/test/gtest-message_test.cc) on the relevant platforms:
 ```
 cd test
 
-ctest -S run.cmake -VV -DPLATFORM=osx
-ctest -S run.cmake -VV -DPLATFORM=ios
-ctest -S run.cmake -VV -DPLATFORM=android
-ctest -S run.cmake -VV -DPLATFORM=emscripten
+$RUN_TEST -DPLATFORM=osx
+$RUN_TEST -DPLATFORM=ios
+$RUN_TEST -DPLATFORM=android
+$RUN_TEST -DPLATFORM=emscripten
 ```
 
 Expected output:
 ```
 Running main() from gtest_main.cc
-[==========] Running 1 test from 1 test case.
+[==========] Running 17 tests from 1 test case.
 [----------] Global test environment set-up.
-[----------] 1 test from MathTest
-[ RUN      ] MathTest.TwoPlusTwoEqualsFour
-[       OK ] MathTest.TwoPlusTwoEqualsFour (0 ms)
-[----------] 1 test from MathTest (2 ms total)
+[----------] 17 tests from MessageTest
+[ RUN      ] MessageTest.DefaultConstructor
+[       OK ] MessageTest.DefaultConstructor (1 ms)
+[ RUN      ] MessageTest.CopyConstructor
+[       OK ] MessageTest.CopyConstructor (1 ms)
+[ RUN      ] MessageTest.ConstructsFromCString
+[       OK ] MessageTest.ConstructsFromCString (0 ms)
+[ RUN      ] MessageTest.StreamsFloat
+[       OK ] MessageTest.StreamsFloat (3 ms)
+[ RUN      ] MessageTest.StreamsDouble
+[       OK ] MessageTest.StreamsDouble (1 ms)
+[ RUN      ] MessageTest.StreamsPointer
+[       OK ] MessageTest.StreamsPointer (1 ms)
+[ RUN      ] MessageTest.StreamsNullPointer
+[       OK ] MessageTest.StreamsNullPointer (0 ms)
+[ RUN      ] MessageTest.StreamsCString
+[       OK ] MessageTest.StreamsCString (1 ms)
+[ RUN      ] MessageTest.StreamsNullCString
+[       OK ] MessageTest.StreamsNullCString (0 ms)
+[ RUN      ] MessageTest.StreamsString
+[       OK ] MessageTest.StreamsString (0 ms)
+[ RUN      ] MessageTest.StreamsStringWithEmbeddedNUL
+[       OK ] MessageTest.StreamsStringWithEmbeddedNUL (1 ms)
+[ RUN      ] MessageTest.StreamsNULChar
+[       OK ] MessageTest.StreamsNULChar (0 ms)
+[ RUN      ] MessageTest.StreamsInt
+[       OK ] MessageTest.StreamsInt (0 ms)
+[ RUN      ] MessageTest.StreamsBasicIoManip
+[       OK ] MessageTest.StreamsBasicIoManip (1 ms)
+[ RUN      ] MessageTest.GetString
+[       OK ] MessageTest.GetString (0 ms)
+[ RUN      ] MessageTest.StreamsToOStream
+[       OK ] MessageTest.StreamsToOStream (0 ms)
+[ RUN      ] MessageTest.DoesNotTakeUpMuchStackSpace
+[       OK ] MessageTest.DoesNotTakeUpMuchStackSpace (0 ms)
+[----------] 17 tests from MessageTest (14 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test case ran. (10 ms total)
-[  PASSED  ] 1 test.
+[==========] 17 tests from 1 test case ran. (22 ms total)
+[  PASSED  ] 17 tests.
 ```
-
-**Roadmap**
-- Building and running Google's [official test-suite](https://github.com/arielm/googletest/tree/patches/test) on all the relevant platforms.
