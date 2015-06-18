@@ -67,4 +67,5 @@ Expected output:
 ```
 
 **Notes:**
-- `$RUN_TEST` is a shortcut to `"ctest -S $GTEST_ROOT/cmake/run.cmake -VV"` 
+- A platform-agnostic [CMakeLists.txt](../blob/master/test/CMakeLists.txt) is used, together with this [CTestConfig.cmake](../blob/master/test/CTestConfig.cmake)
+- `$RUN_TEST` is a shortcut to `"ctest -S $GTEST_ROOT/cmake/run.cmake -VV"`
