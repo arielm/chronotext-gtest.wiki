@@ -10,7 +10,7 @@
 - Emscripten:
   - Apply this [tiny patch](https://github.com/arielm/chronotext-gtest/blob/master/patches/emscripten-1.32.0/patch.diff) to [1.32.0](https://github.com/kripken/emscripten/tree/1.32.0)
 
-Build and run [gtest-message_test.cc](../blob/master/test/gtest-message_test.cc) on the relevant platforms:
+Build and run a couple of C++ tests (e.g. [gtest-message_test.cc](../blob/master/test/gtest-message_test.cc)) on the relevant platforms:
 ```
 cd test
 
@@ -20,7 +20,7 @@ $RUN_TEST -DPLATFORM=android
 $RUN_TEST -DPLATFORM=emscripten
 ```
 
-Expected output:
+Expected output (excerpt):
 ```
 [==========] Running 17 tests from 1 test case.
 [----------] Global test environment set-up.
@@ -69,3 +69,5 @@ Expected output:
 **Notes:**
 - A platform-agnostic [CMakeLists.txt](../blob/master/test/CMakeLists.txt) is used, together with this [CTestConfig.cmake](../blob/master/test/CTestConfig.cmake)
 - `$RUN_TEST` is a shortcut to `"ctest -S $GTEST_ROOT/cmake/run.cmake -VV"`
+  - It invokes the [run.cmake](https://github.com/arielm/chronotext-gtest/blob/master/cmake/run.cmake) CTest script.
+  - Pass `-V` instead of `-VV` in order to reduce verbosity.
