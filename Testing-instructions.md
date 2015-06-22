@@ -66,6 +66,6 @@ Expected output (excerpt):
 
 **Notes:**
 - A platform-agnostic [CMakeLists.txt](../blob/master/test/CMakeLists.txt) is used, together with this [CTestConfig.cmake](../blob/master/test/CTestConfig.cmake)
-- `$RUN_TEST` is a shortcut to `"ctest -S $GTEST_ROOT/cmake/run.cmake -VV"`
+- `$RUN_TEST` is a shortcut to `"ctest -S $GTEST_PATH/cmake/run.cmake -VV"`
   - It invokes the [run.cmake](https://github.com/arielm/chronotext-gtest/blob/master/cmake/run.cmake) CTest script.
   - Pass `-V` instead of `-VV` in order to reduce verbosity.
