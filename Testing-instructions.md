@@ -5,10 +5,8 @@
 
 **Starting point:**
 - [Building instructions](Building instructions)
-- Define the `GTEST_ROOT` variable, e.g.  
-  `export GTEST_ROOT=~/DEV/chronotext-gtest`
-- Emscripten:
-  - Apply this [tiny patch](https://github.com/arielm/chronotext-gtest/blob/master/patches/emscripten-1.32.0/patch.diff) to [1.32.0](https://github.com/kripken/emscripten/tree/1.32.0)
+- Define the `GTEST_PATH` variable, e.g.  
+  `export GTEST_PATH=~/DEV/chronotext-gtest`
 
 Build and run a couple of C++ tests (e.g. [gtest-message_test.cc](../blob/master/test/gtest-message_test.cc)) on the relevant platforms:
 ```
