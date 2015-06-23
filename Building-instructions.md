@@ -9,7 +9,7 @@
   - [NDK r10e](https://developer.android.com/tools/sdk/ndk) (GCC 4.9)
   - [SDK Tools r24.2.0](http://developer.android.com/tools/sdk/tools-notes.html), with SDK Platform 16
 - Emscripten platform:
-  - [1.32.0](https://github.com/kripken/emscripten/tree/1.32.0) built [manually](https://kripken.github.io/emscripten-site/docs/building_from_source/building_emscripten_from_source_on_mac_os_x.html)  
+  - [1.33.0](https://github.com/kripken/emscripten/tree/1.33.0) built [manually](https://kripken.github.io/emscripten-site/docs/building_from_source/building_emscripten_from_source_on_mac_os_x.html)  
 
 **Starting point**
 - Android: define the `NDK_PATH` variable, e.g.  
