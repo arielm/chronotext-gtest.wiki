@@ -10,16 +10,17 @@
   - [SDK Tools r24.2.0](http://developer.android.com/tools/sdk/tools-notes.html), with SDK Platform 16
 - Emscripten platform:
   - [1.33.0](https://github.com/kripken/emscripten/tree/1.33.0) built [manually](https://kripken.github.io/emscripten-site/docs/building_from_source/building_emscripten_from_source_on_mac_os_x.html)
-- Windows (mxe) platform:
-  - [boot2docker 1.7.0](http://boot2docker.io)
+- Windows/MXE platform:
+  - [MXE](http://mxe.cc) (tested with [5080308e17](https://github.com/mxe/mxe/tree/5080308e17))
+  - [Wine 1.6.2](https://www.winehq.org)
 
 **Starting point**
 - Android: define the `NDK_PATH` variable, e.g.  
   `export NDK_PATH=~/DEV/android-ndk`
 - Emscripten: define the `EMSCRIPTEN_PATH` variable, e.g.  
   `export EMSCRIPTEN_PATH=~/DEV/emscripten`
-- Windows (mxe): launch [the docker container](https://github.com/thewtex/cross-compilers/tree/master/windows-x86) with a volume mounted under `/root`, e.g.  
-  `run --rm -it -v ~/DEV:/root/DEV:rw thewtex/cross-compiler-windows-x86`
+- Windows/MXE: define the `MXE_PATH` variable, e.g.  
+  `export MXE_PATH=~/DEV/mxe`
 
 1) Download and unpack GoogleTest:
 ```
@@ -46,6 +47,13 @@ source setup.sh
   - `cmake` should be invoked without `-G Ninja`
 - Emscripten: be sure to properly include `cxxabi.h`, e.g.
   - `ln -s "$EMSCRIPTEN_PATH/system/lib/libcxxabi/include/cxxabi.h" "$EMSCRIPTEN_PATH/system/local/include/"`
-- Windows (mxe): add a couple of critical packages to [the docker container](https://github.com/thewtex/cross-compilers/tree/master/windows-x86) (which only includes `gcc`):
-  - `make zlib`
-  - `make bzip2`
+- Windows/MXE:
+  - Make MXE with a `settings.mk` such as:
+  ```
+  MXE_TARGETS := i686-w64-mingw32.static
+  LOCAL_PKG_LIST := gcc zlib
+  .DEFAULT local-pkg-list:
+  local-pkg-list: $(LOCAL_PKG_LIST)
+  ```
+  - It is also possible to use [this docker container](https://github.com/thewtex/cross-compilers/tree/master/windows-x86) via [boot2docker 1.7.0](http://boot2docker.io) with a volume mounted under `/root`, e.g.  
+  `run --rm -it -v ~/DEV:/root/DEV:rw thewtex/cross-compiler-windows-x86`
