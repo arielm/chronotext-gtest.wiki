@@ -2,6 +2,7 @@
 - iOS: device connected and accessible via [`ios-deploy`](https://github.com/phonegap/ios-deploy)
 - Android: device connected and accessible via [`adb`](http://developer.android.com/tools/help/adb.html)
 - Emscripten: [`node`](https://nodejs.org) accessible from the command-line
+- Windows (mxe): [this docker container](https://github.com/thewtex/cross-compilers/tree/master/windows-x86) accessible via [boot2docker](http://boot2docker.io)
 
 **Starting point:**
 - [Building instructions](Building instructions)
@@ -16,6 +17,7 @@ $RUN_TEST -DPLATFORM=osx
 $RUN_TEST -DPLATFORM=ios
 $RUN_TEST -DPLATFORM=android
 $RUN_TEST -DPLATFORM=emscripten
+$RUN_TEST -DPLATFORM=mxe
 ```
 
 Expected output (excerpt):
