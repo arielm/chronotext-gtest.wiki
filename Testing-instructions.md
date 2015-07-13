@@ -12,11 +12,11 @@ Build and run a couple of C++ tests (e.g. [gtest-message_test.cc](../blob/master
 ```
 cd test
 
-$RUN_TEST -DPLATFORM=osx
-$RUN_TEST -DPLATFORM=ios
-$RUN_TEST -DPLATFORM=android
-$RUN_TEST -DPLATFORM=emscripten
-$RUN_TEST -DPLATFORM=mxe
+RUN_TEST -DPLATFORM=osx
+RUN_TEST -DPLATFORM=ios
+RUN_TEST -DPLATFORM=android
+RUN_TEST -DPLATFORM=emscripten
+RUN_TEST -DPLATFORM=mxe
 ```
 
 Expected output (excerpt):
@@ -67,6 +67,6 @@ Expected output (excerpt):
 
 **Notes:**
 - A platform-agnostic [CMakeLists.txt](../blob/master/test/CMakeLists.txt) is used, together with this [CTestConfig.cmake](../blob/master/test/CTestConfig.cmake)
-- `$RUN_TEST` is a shortcut to `"ctest -S $GTEST_PATH/cmake/run.cmake -VV"`
+- `RUN_TEST` is an alias to `"ctest -S $GTEST_PATH/cmake/run.cmake -VV"`
   - It invokes the [run.cmake](https://github.com/arielm/chronotext-gtest/blob/master/cmake/run.cmake) CTest script.
   - Pass `-V` instead of `-VV` in order to reduce verbosity.
